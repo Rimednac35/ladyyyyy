@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lady — Pour Elle</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      color:#fff;
+      line-height:1.35;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,0.45), rgba(0,0,0,0.55)),
+        url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') center/cover no-repeat fixed;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px;
+    }
+
+    .corner-tag{
+      position:fixed;
+      left:18px;
+      top:18px;
+      background:rgba(255,255,255,0.08);
+      color:#ffeedd;
+      padding:10px 14px;
+      border-radius:12px;
+      font-weight:600;
+      letter-spacing:0.06em;
+      box-shadow:0 6px 18px rgba(0,0,0,0.6);
+      transform: rotate(-6deg);
+      backdrop-filter: blur(4px);
+      z-index:30;
+    }
+
+    .card{
+      width:min(980px,94%);
+      max-width:1100px;
+      background:linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+      border:1px solid rgba(255,255,255,0.12);
+      border-radius:24px;
+      padding:32px;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+      display:grid;
+      grid-template-columns: 1fr 420px;
+      gap:28px;
+      align-items:stretch;
+      backdrop-filter: blur(6px) saturate(120%);
+    }
+
+    .left{
+      padding:18px 8px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+    h1{
+      font-size:40px;
+      margin-bottom:8px;
+      letter-spacing:0.02em;
+      text-shadow: 0 6px 22px rgba(0,0,0,0.6);
+      color: #fffbea;
+    }
+    h2{
+      font-size:16px;
+      margin-bottom:18px;
+      color:#ffefdf;
+      opacity:0.95;
+    }
+    .quote{
+      font-style:italic;
+      background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      padding:14px 16px;
+      border-radius:14px;
+      border:1px solid rgba(255,255,255,0.06);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.45) inset;
+      margin-bottom:18px;
+      color:#fff9f2;
+    }
+    .compliments{
+      display:grid;
+      gap:12px;
+      margin-top:6px;
+    }
+    .compliment{
+      padding:12px 14px;
+      border-radius:12px;
+      background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.04);
+      transition:transform .35s, box-shadow .35s;
+      font-weight:600;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.45);
+    }
+    .compliment:hover{
+      transform:translateY(-6px) scale(1.01);
+      box-shadow: 0 18px 46px rgba(0,0,0,0.65);
+    }
+    .right{
+      padding:18px;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+      align-items:center;
+      justify-content:center;
+    }
+
+    /* --- Değiştirilen kısım: Resim yerine sadece isim --- */
+    .portrait{
+      width:100%;
+      height:200px;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      border:none;
+      box-shadow:none;
+      background:none;
+    }
+    .name-tag{
+      font-size:42px;
+      font-weight:700;
+      font-family:"Georgia", serif;
+      color:#fff5f0;
+      text-shadow:0 6px 22px rgba(0,0,0,0.6);
+      letter-spacing:2px;
+    }
+
+    .music-wrap{
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+    }
+    .music-btn{
+      border:0;
+      padding:14px 24px;
+      font-size:18px;
+      border-radius:999px;
+      cursor:pointer;
+      font-weight:700;
+      background:linear-gradient(90deg,#ff7aa2 0%, #ffb399 100%);
+      color:#3a0810;
+      box-shadow: 0 18px 40px rgba(255,122,162,0.18);
+      transition:transform .22s, box-shadow .22s;
+    }
+    .music-btn:hover{
+      transform:translateY(-6px) scale(1.02);
+    }
+    .music-sub{
+      font-size:12px;
+      opacity:0.9;
+      color:#fff7f3;
+      text-align:center;
+    }
+    .footer-note{
+      margin-top:14px;
+      font-size:12px;
+      color:#fff0e6;
+      opacity:0.9;
+      text-align:center;
+    }
+    @media (max-width:920px){
+      .card{ grid-template-columns:1fr; }
+      .portrait{ height:160px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="corner-tag">bay candemir</div>
+
+  <main class="card">
+    <section class="left">
+      <h1>Pour toi, Lady</h1>
+      <h2>Un petit site étincelant, créé juste pour ton sourire.</h2>
+
+      <div class="quote">
+        Depuis le premier jour, ton sourire est devenu mon soleil. Ce site cache un petit secret :
+        <em>“tu es mon éternité”</em> — personne d'autre ne le saura, sauf toi et moi.
+      </div>
+
+      <div class="compliments">
+        <div class="compliment">Chaque fois que tu ris, le monde semble s'arrêter pour écouter ta lumière.</div>
+        <div class="compliment">Tu portes la grâce comme on porte un trésor — naturellement et sans effort.</div>
+        <div class="compliment">Tes yeux racontent des poèmes que mon cœur comprend sans traduction.</div>
+        <div class="compliment">Être près de toi rend chaque instant précieux.</div>
+      </div>
+
+      <p class="footer-note">Ces mots sont pour toi — écrits pour que tu les retrouves quand tu veux sourire encore.</p>
+    </section>
+
+    <aside class="right">
+      <div class="portrait">
+        <div class="name-tag">Lady</div>
+      </div>
+
+      <div class="music-wrap">
+        <button class="music-btn" id="playBtn" onclick="openRomanticJazz()">lütfen tıkla</button>
+      </div>
+      <div class="music-sub">Cliquez pour ouvrir une sélection de jazz romantique.</div>
+    </aside>
+  </main>
+
+  <script>
+    function openRomanticJazz(){
+      window.open("https://www.youtube.com/watch?v=TcewiJGWFLo&list=RDTcewiJGWFLo&start_radio=1","_blank");
+      const btn=document.getElementById('playBtn');
+      btn.textContent="Açılıyor...";
+      setTimeout(()=>{btn.textContent="lütfen tıkla";},1500);
+    }
+  </script>
+</body>
+</html>
